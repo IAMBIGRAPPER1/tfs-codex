@@ -1,0 +1,1 @@
+// [PROJECT] · [YOUR NAME] · ALL RIGHTS [YOURS].
